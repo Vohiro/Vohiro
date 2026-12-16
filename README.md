@@ -8,17 +8,17 @@
 
 <!-- 🔗 Update these links with your own social media and contact information -->
 <p align="center">
-  <a href="https://linkedin.com/in/your-profile-url"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"></a>
-  <a href="https://youtube.com/your-channel-url"><img src="https://img.shields.io/badge/YouTube-My_Channel-red?style=for-the-badge&logo=youtube"></a>
+  <a href="https://www.linkedin.com/in/vohiro-david-59992a177"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"></a>
+  <a href="https://youtube.com/your-channel-url"><img src="https://img.shields.io/badge/Portfolio-Visit_My_Portfolio-blue?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
   <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-Contact-green?style=for-the-badge&logo=gmail"></a>
 </p>
 
 ## 🚀 About Me 
-I'm a data analyst passionate about helping businesses make sense of their data. I enjoy transforming complex, messy datasets into clear stories and actionable insights.
+I am a data and technology professional passionate about transforming complex data into intelligent solutions that solve real-world problems.
 
-My focus is on building dashboards that get used, automating repetitive tasks to free up teams for more interesting problems, and creating models that help businesses plan for the future.
+My interests and experience span **Data Analytics, Data Science, Data Engineering, Software Engineering and Computer Vision**. I enjoy uncovering insights, building predictive models, automating processes, developing software and exploring how AI can turn information into practical solutions.
 
-When I'm not working with data, I enjoy [Your Hobby or Passion, e.g., creating content, hiking, mentoring others, etc.]. I love the "aha!" moment when data reveals something new and useful.
+I am driven by curiosity, continuous learning and the desire to build technology that makes a meaningful impact. I believe the most interesting solutions emerge when data, intelligence and engineering come together.
 
 <!-- 🌐 Replace "your-username" with your actual GitHub username -->
 ### [🏆 Check Out My Full Portfolio Website](https://your-username.github.io/)
