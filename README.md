@@ -9,7 +9,7 @@
 <!-- 🔗 Update these links with your own social media and contact information -->
 <p align="center">
   <a href="https://www.linkedin.com/in/vohiro-david-59992a177"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"></a>
-  <a href="https://youtube.com/your-channel-url"><img src="https://img.shields.io/badge/Portfolio-Visit_My_Portfolio-blue?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+  <a href="https://docs.google.com/document/d/1NDHJIWIf1EwOKO3Neu1vFpKJtjCZTdVLNtz5MS9IWT8/edit?tab=t.0"><img src="https://img.shields.io/badge/Resume-Checkout_my_Resume-blue?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
   <a href="mailto:dvohiro@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-blue?style=for-the-badge&logo=gmail"></a>
 </p>
 
